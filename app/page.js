@@ -1,3 +1,4 @@
+"use client";
 import React from 'react';
 import { Button, Space, Typography, Card } from 'antd';
 
@@ -24,12 +25,8 @@ function Home() {
         <Button type="default" danger> Default Danger</Button>
         <Button type="dashed" ghost>Dashed Ghost</Button>
         <Button type="text" disabled>Text Disabled</Button>
-        <Button type="link" danger>
-          Link Danger
-        </Button>
-        <Button type="primary" ghost danger>
-          Ghost Danger
-        </Button>
+        <Button type="link" danger>Link Danger</Button>
+        <Button type="primary" ghost danger>Ghost Danger</Button>
       </Space>
     </Card>
   );
